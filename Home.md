@@ -4,10 +4,10 @@ Welcome to the fullstack wiki!
 
 [MVP List](mvp_list)
 
+[Routes](routes)
+
 [Sample State](sample_state)
 
 [Schema](schema)
-
-[Routes](routes)
 
 [Wireframes](wireframes)
