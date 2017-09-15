@@ -1,8 +1,8 @@
 Welcome to the fullstack wiki!
 
-[Component Hierarchy](Component Hierarchy)
+[Component Hierarchy](Component_Hierarchy)
 
-[MVP List](MVP List)
+[MVP List](MVP_List)
 
 [Routes](Routes)
 
