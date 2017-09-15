@@ -1,8 +1,8 @@
 Welcome to the fullstack wiki!
 
 [schema](schema)
-[sample state](sample state)
-[mvp list](mvp list)
+[sample_state](sample state)
+[mvp_list](mvp list)
 [routes](routes)
 [wireframes](wireframes)
-[component hierarchy](component hierarchy)
+[component_hierarchy](component hierarchy)
