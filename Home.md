@@ -1,13 +1,13 @@
 Welcome to the fullstack wiki!
 
-[Schema](schema)
+[Component Hierarchy](component_hierarchy)
+
+[MVP List](mvp_list)
 
 [Sample State](sample_state)
 
-[MVP List](mvp_list)
+[Schema](schema)
 
 [Routes](routes)
 
 [Wireframes](wireframes)
-
-[Component Hierarchy](component_hierarchy)
