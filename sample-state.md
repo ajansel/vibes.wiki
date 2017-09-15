@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       1: {
@@ -55,3 +55,4 @@
     img_url: "https://cdn.pixabay.com/photo/2016/10/21/14/46/norway-1758183_1280.jpg"
   }
 }
+`
