@@ -44,10 +44,6 @@
   + ProfileIndexContainer
     + `Widget`
       + State: `users[:id]`, `ui`
-    + `SongSearchIndexContainer`
-      + `SongSearchIndex`
-        + `SongSearchIndexItem`
-          + State: none (will be made with separate ajax)
     + `PostIndex`
       + `PostIndexItem`
         + State: `posts[:id]`, `users[:id]`, `ui`
