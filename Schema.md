@@ -37,6 +37,19 @@
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
+## followers
+| **column name**   | **data type** | **details**                    |
+| ---------------   |:-------------:| :-------                       |
+| `id`              | integer       | not null, primary key          |
+| `followee_id`     | integer       | not null, indexed, foreign key |
+| `follower_id`     | integer       | not null, indexed, foreign key |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
+
+* `follower_id` references `users`
+* `followee_id` references `users`
+* index on `[:follower_id, :followee_id], unique: true`
+
 
 
 # Song components (aka songs and artists)
