@@ -21,4 +21,4 @@
 
 **Note:** At the top of every page, the "search" bar will be a user search. It will be a drop down list that is on the top layer of the app. 
 
-**Note:** The two search boxes for song and artist on the user's dashboard, will be a drop down list.
+**Note:** The two search boxes for song and artist on the user's dashboard, will also be a drop down list that is on the top layer of the app.
