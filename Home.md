@@ -1,4 +1,5 @@
-## Welcome to the fullstack wiki!
+## Welcome to the fullstack wiki! 
+### Here's a link to the app: [Vibes](broken) (It doesn't work yet)
 
 + [Component Hierarchy](Component-Hierarchy)
 + [MVP List](MVP-List)
