@@ -4,7 +4,8 @@
 | **column name**   | **data type** | **details**                    |
 | ---------------   |:-------------:| :-------                       |
 | `id`              | integer       | not null, primary key          |
-| `username`        | string        | not null, indexed              |
+| `name`            | string        | not null, indexed              |
+| `username`        | string        | not null, indexed, unique      |
 | `email`           | string        | not null, indexed, unique      |
 | `img_url`         | string        | not null                       |
 | `password_digest` | string        | not null                       |
@@ -45,18 +46,19 @@
 | `id`              | integer       | not null, primary key          |
 | `title`           | string        | not null                       |
 | `lyrics(aka body)`| text          | not null                       |
-| `img_url`         | string        | not null                       |
 | `artist_id`       | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
 * `artist_id` references `artists`
+* could also add an artist_url down the road if necessary / wanted
 
 ## artists
 | **column name**   | **data type** | **details**                    |
 | ---------------   |:-------------:| :-------                       |
 | `id`              | integer       | not null, primary key          |
 | `name `           | string        | not null                       |
-| `img_url`         | string        | not null                       |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
+
+* could also add an artist_url down the road if necessary / wanted
