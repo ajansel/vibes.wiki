@@ -1,25 +1,25 @@
 Here is a list of the wireframes. These pictures can be seen individually, in a pdf, or in the actual experience design file (.xd) [HERE](https://github.com/ajansel/fullstack/tree/master/wireframes)
 
 # Home Page
-![Home Page](https://github.com/ajansel/fullstack/blob/master/wireframes/Home%20Page%20final.png?raw=true)
+![Home Page](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Home%20Page.png?raw=true)
 
 # Sign Up
-![Sign Up](https://github.com/ajansel/fullstack/blob/master/wireframes/Sign%20In.png?raw=true)
+![Sign Up](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Sign%20In.png?raw=true)
 
 # Log In
-![Log In](https://github.com/ajansel/fullstack/blob/master/wireframes/Log%20In.png?raw=true)
+![Log In](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Log%20In.png?raw=true)
 
 # User Dashboard
-![User Dashboard](https://github.com/ajansel/fullstack/blob/master/wireframes/User%20Dashboard%20(the%20user%E2%80%99s%20own%20profile%20page).png?raw=true)
+![User Dashboard](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/User%20Dashboard.png?raw=true)
 
 # User Profile
-![User Profile](https://github.com/ajansel/fullstack/blob/master/wireframes/User%20Dashboard%20(different%20user%E2%80%99s%20profile%20page).png?raw=true)
+![User Profile](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/User%20Profile.png?raw=true)
 
 # Create Post 
-![Create Post](https://github.com/ajansel/fullstack/blob/master/wireframes/Post%20Create%20NOTE%20feed%20is%20grayed%20out%20behind.png?raw=true)
+![Create Post](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Post%20Create%20NOTE%20feed%20is%20grayed%20out%20behind.png?raw=true)
 
 # Show Post 
-![Show Post](https://github.com/ajansel/fullstack/blob/master/wireframes/Post%20Show%20NOTE%20feed%20is%20grayed%20out%20behind.png?raw=true)
+![Show Post](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Post%20Show%20NOTE%20feed%20is%20grayed%20out%20behind.png?raw=true)
 
 **Note:** At the top of every page, the "search" bar will be a user search. It will be a drop down list that is on the top layer of the app. 
 
