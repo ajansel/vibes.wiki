@@ -7,7 +7,7 @@ Welcome to the fullstack wiki!
 + [Schema](Schema)
 + [Wireframes](Wireframes)
 
-## Questions for Aaron
+Questions for Aaron
 1. Question: Are songs/artists/lyrics correct in my state?
   + I'm assuming I'll do a get request any time I need the entire lyrics (on show and create)
   + But song and artist I need at all times during the post's life cycle
