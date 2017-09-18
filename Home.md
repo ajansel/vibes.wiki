@@ -14,5 +14,5 @@ Questions for Aaron
 2. Question: Is it okay to do two search boxes like I did?
   + I'd prefer to do a single search box as a bonus unless it is easier than I'm thinking.
 3. Question: User search is crucial for the functionality of my site (and following), do I need to make any of that an MVP?
-4. Question: I'm having trouble knowing when to nest routes. I will likely need to rethink them.
+4. Question: I'm having the most trouble with component hierarchy and when to nest routes.
 5. Question: Are the details of each of my MVPs accurate with what you were envisioning? 
