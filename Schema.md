@@ -51,7 +51,7 @@
 | `updated_at`      | datetime      | not null                       |
 
 * `artist_id` references `artists`
-* could also add an artist_url down the road if necessary / wanted
+* could also add a song_url down the road if necessary / wanted
 
 ## artists
 | **column name**   | **data type** | **details**                    |
