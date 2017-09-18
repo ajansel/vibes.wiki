@@ -1,4 +1,4 @@
-# Here is a list of the wireframes. These pictures can be seen individually, in a pdf, or in the actual experience design file (.xd) [HERE](https://github.com/ajansel/fullstack/tree/master/wireframes)
+Here is a list of the wireframes. These pictures can be seen individually, in a pdf, or in the actual experience design file (.xd) [HERE](https://github.com/ajansel/fullstack/tree/master/wireframes)
 
 # Home Page
 ![Home Page](https://github.com/ajansel/fullstack/blob/master/wireframes/Home%20Page%20final.png?raw=true)
