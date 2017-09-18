@@ -29,27 +29,36 @@
       body: "Wasted away again in Margaritaville",
       artist: "Jimmy Buffett",
       song: "Margaritaville",
-      author_id: 2,
-      likes: 12,
+      author_id: 1,
+      likes: 92,
       // current_user_likes allows us to know whether to post or delete a user's like!
       current_user_likes: false
     },
     2: {
       id: 2,
       body: "It's only half-past twelve but I don't care, It's five o'clock somewhere",
-      author_id: 2,
+      author_id: 3,
       artist: "Jimmy Buffett",
-      song: "Margaritaville",
-      likes: 45,
+      song: "It's 5 O'Clock Somewhere",
+      likes: 26,
       current_user_likes: true
     },
     3: {
       id: 3,
-      body: "And I don't think your beautiful, i think your beyond it.",
+      body: "The ocean is my only medication, Wishing my condition isn't ever going to go away",
+      author_id: 2,
+      artist: "Zac Brown Band",
+      song: "Knee Deep",
+      likes: 7,
+      current_user_likes: false
+    },
+    3: {
+      id: 4,
+      body: "Baby, I know you ain't scared to catch feels, Feels with me",
       author_id: 1,
-      artist: "Lil Wayne",
-      song: "Every Girl",
-      likes: 16,
+      artist: "Calvin Harris",
+      song: "Feels",
+      likes: 84,
       current_user_likes: true
     }
   },
@@ -70,6 +79,7 @@
     img_url: "https://cdn.pixabay.com/photo/2016/10/21/14/46/norway-1758183_1280.jpg"
   }
 }
+
 
 
 ```
