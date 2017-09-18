@@ -37,7 +37,7 @@
 # Frontend Routes
 + /login
 + /signup
-+ /feed - post feed, homepage
++ /dashboard (includes feed, basically homepage)
 + /users/:userId - user profile
 + /posts/new - create a chirp
 + /posts/:postId - post show
