@@ -57,8 +57,11 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    postCreator: ["Please highlight the snippet you'd like to post"],
+    logIn: ["Incorrect username/password combination"],
+    signIn: ["Password must be at least 6 characters",
+             "Please enter a valid email", "Email is already taken",
+             "Username is already taken"],
+    postCreator: ["Post can't be blank, highlight the snippet you'd like to post"],
   },
   session: {
     id: 57,
