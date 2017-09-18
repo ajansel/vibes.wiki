@@ -1,5 +1,5 @@
 # Home Page
-![Home Page](https://github.com/ajansel/fullstack/blob/master/wireframes/Home%20Page.png?raw=true)
+![Home Page](https://github.com/ajansel/fullstack/blob/master/wireframes/Home%20Page%20final.png?raw=true)
 
 # Sign Up
 ![Sign Up](https://github.com/ajansel/fullstack/blob/master/wireframes/Sign%20In.png?raw=true)
