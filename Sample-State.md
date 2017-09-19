@@ -1,3 +1,4 @@
+#### Refactored errors reducer to just have 'session' errors slice rather than login AND sign up
 ```javascript
 
 {
