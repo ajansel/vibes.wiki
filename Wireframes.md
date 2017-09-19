@@ -10,7 +10,7 @@ Here is a list of the wireframes. These pictures can be seen individually, in a 
 ![Log In](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/Log%20In.png?raw=true)
 
 # User Dashboard
-## The post creation book will be combined into one search box for simplicity
+#### The post creation book will be combined into one search box for simplicity
 ![User Dashboard](https://github.com/ajansel/fullstack/blob/master/wireframes/pictures/User%20Dashboard.png?raw=true)
 
 # User Profile
