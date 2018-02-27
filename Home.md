@@ -1,5 +1,5 @@
 ## Welcome to the fullstack wiki! 
-#### Live Link: [Vibes](https://www.heroku.com/) 
+#### Live Link: [Vibes](https://vibes-fullstack.herokuapp.com/#/) 
 
 + [Component Hierarchy](Component-Hierarchy)
 + [MVP List](MVP-List)
